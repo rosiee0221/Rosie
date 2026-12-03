@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elora Pixels — Create • Design • Inspire</title>
+<style>
+:root{--olive:#68734b;--deep:#3e4930;--ivory:#f8f5e9;--cream:#eeead9;--sage:#dce0ce;--ink:#303327}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{position:sticky;top:0;background:rgba(248,245,233,.94);backdrop-filter:blur(10px);border-bottom:1px solid #d9dccb;z-index:5}
+.nav{max-width:1100px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:1.5rem;font-weight:bold;color:var(--deep);letter-spacing:.02em}.logo span{font-weight:normal;font-style:italic}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:var(--deep);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--olive)}
+.hero{max-width:1100px;margin:auto;padding:76px 24px 66px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font:600 .75rem Arial,sans-serif;color:var(--olive)}
+h1{font-size:clamp(3.2rem,8vw,6.4rem);line-height:.95;margin:16px 0;color:var(--deep);font-weight:normal;letter-spacing:-.045em}h1 em{font-weight:normal}
+.lead{font-size:1.2rem;line-height:1.7;max-width:550px;color:#565a45}
+.btn{display:inline-block;background:var(--olive);color:white;text-decoration:none;padding:14px 23px;border-radius:999px;margin-top:18px;font:600 .9rem Arial,sans-serif;letter-spacing:.03em}.btn:hover{background:var(--deep)}
+.art-card{background:var(--sage);border-radius:48% 48% 18px 18px;padding:26px;min-height:380px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.art-card:before,.art-card:after{content:"✦";position:absolute;color:#f8f5e9;font-size:2rem}.art-card:before{top:35px;left:38px}.art-card:after{right:38px;bottom:38px}
+.art-inner{border:1px solid rgba(62,73,48,.35);border-radius:50%;width:270px;height:270px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--deep);transform:rotate(-7deg)}
+.art-inner strong{font-size:2.3rem;font-weight:normal;font-style:italic}.art-inner small{letter-spacing:.18em;text-transform:uppercase;margin-top:12px;font: .7rem Arial,sans-serif}
+section{padding:68px 24px}.section-inner{max-width:1050px;margin:auto}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,4vw,3rem);font-weight:normal;color:var(--deep);margin:10px 0}.section-head p{color:#686b57;line-height:1.6}
+.services{background:var(--cream)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.service{background:var(--ivory);padding:25px 20px;border-radius:14px;border:1px solid #e0dfd1}.service .icon{font-size:1.6rem;color:var(--olive)}.service h3{font-size:1.25rem;font-weight:normal;color:var(--deep)}.service p{font-size:.95rem;line-height:1.6;color:#686b57}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}.about-mark{background:var(--olive);color:var(--ivory);padding:45px;border-radius:16px;text-align:center;font-size:2rem;font-style:italic}.about p{line-height:1.8;color:#5e624d}
+.contact{background:var(--deep);color:var(--ivory);text-align:center}.contact h2{font-size:2.6rem;font-weight:normal;margin:10px 0}.contact p{color:#e0e2d4;line-height:1.7}.contact .btn{background:var(--ivory);color:var(--deep)}footer{text-align:center;padding:22px;color:#73765f;font-size:.85rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:50px;gap:30px}.art-card{min-height:300px}.art-inner{width:220px;height:220px}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:15px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.hero{padding-inline:20px}section{padding:52px 20px}}
+
+.order-form{max-width:720px;margin:28px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
+.order-form label{display:block;font: .85rem Arial,sans-serif;color:#e0e2d4}
+.order-form input,.order-form select,.order-form textarea{width:100%;margin-top:7px;padding:12px;border:1px solid #c8ceb8;border-radius:9px;background:var(--ivory);color:var(--ink);font:1rem Georgia,serif}
+.order-form .wide{grid-column:1/-1}.order-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.order-actions button{border:0;cursor:pointer;background:var(--ivory);color:var(--deep);padding:13px 20px;border-radius:999px;font:600 .9rem Arial,sans-serif}
+.order-actions button:hover{background:var(--sage)}
+.form-note{font-size:.82rem!important;color:#dce0ce!important}
+@media(max-width:560px){.order-form{grid-template-columns:1fr}.order-form .wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="#home" style="text-decoration:none">Elora <span>Pixels</span></a><nav><a href="#home">Home</a><a href="#services">What we create</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home">
+<div><div class="eyebrow">Small designs • Big dreams</div><h1>Elora<br><em>Pixels</em></h1><p class="lead">Thoughtful little designs for your big, beautiful ideas. We create aesthetic digital pieces that make your moments and your brand feel special.</p><a class="btn" href="#services">Explore our designs ↗</a></div>
+<div class="art-card" aria-label="Decorative olive and ivory design"><div class="art-inner"><strong>create<br>something lovely</strong><small>create • design • inspire</small></div></div>
+</section>
+<section class="services" id="services"><div class="section-inner"><div class="section-head"><div class="eyebrow">Made with care</div><h2>What we create</h2><p>Digital details, designed to feel like you.</p></div><div class="grid">
+<article class="service"><div class="icon">♡</div><h3>Instagram Templates</h3><p>A cohesive, aesthetic look for your posts and stories.</p></article>
+<article class="service"><div class="icon">✧</div><h3>Digital Planners</h3><p>Pretty, practical pages to help organize your days.</p></article>
+<article class="service"><div class="icon">❀</div><h3>Birthday Invitations</h3><p>Personal invitations for celebrations big and small.</p></article>
+<article class="service"><div class="icon">✦</div><h3>Quote Templates & More</h3><p>Custom creative pieces made around your ideas.</p></article>
+</div></div></section>
+<section id="about"><div class="section-inner about"><div class="about-mark">Your ideas,<br>beautifully made ♡</div><div><div class="eyebrow">A little about us</div><h2 style="font-size:2.5rem;font-weight:normal;color:var(--deep)">Let's make it meaningful.</h2><p>Elora Pixels is a tiny creative studio with a love for soft details, thoughtful layouts, and designs that tell your story. From a simple post template to a one-of-a-kind invitation, every design starts with your idea.</p><p>Have something in mind? We'd love to hear it.</p></div></div></section>
+<section class="contact" id="contact"><div class="section-inner"><div class="eyebrow" style="color:#cbd2b7">Let's create together</div><h2>Have an idea?</h2><p>Tell us what you're dreaming up and we'll help turn it into something lovely.</p>
+<form class="order-form" id="orderForm">
+<label>Your name<input name="name" required placeholder="Name"></label>
+<label>Contact email<input name="email" type="email" required placeholder="you@example.com"></label>
+<label>Design type<select name="type" required><option value="">Choose a design</option><option>Instagram template</option><option>Digital planner</option><option>Birthday invitation</option><option>Quote template</option><option>Other / custom design</option></select></label>
+<label>Preferred colours or style<input name="style" placeholder="Olive green, minimal, floral…"></label>
+<label class="wide">Tell us about your idea<textarea name="details" rows="4" required placeholder="What would you like us to create?"></textarea></label>
+<div class="wide order-actions"><button type="button" id="whatsappBtn">Send via WhatsApp ↗</button><button type="button" id="emailBtn">Send via Email ✉</button></div>
+</form>
+<p class="form-note">Before launch, replace the sample contact details in the website code with a business email and WhatsApp number managed with a trusted adult.</p>
+<script>
+const BUSINESS_WHATSAPP = "91XXXXXXXXXX"; // Replace with country code + business number, digits only
+const BUSINESS_EMAIL = "your-business-email@example.com"; // Replace with your business email
+function orderMessage(){
+ const f=document.getElementById('orderForm');
+ if(!f.reportValidity()) return null;
+ const d=new FormData(f);
+ return `Elora Pixels design enquiry\nName: ${d.get('name')}\nEmail: ${d.get('email')}\nDesign: ${d.get('type')}\nStyle/colours: ${d.get('style')||'Not specified'}\nDetails: ${d.get('details')}`;
+}
+document.getElementById('whatsappBtn').addEventListener('click',()=>{const m=orderMessage();if(m)window.open(`https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(m)}`,'_blank','noopener');});
+document.getElementById('emailBtn').addEventListener('click',()=>{const m=orderMessage();if(m)window.location.href=`mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent('Elora Pixels design enquiry')}&body=${encodeURIComponent(m)}`;});
+</script></div></section>
+</main><footer>© 2026 Elora Pixels · Create • Design • Inspire</footer>
+</body></html>
